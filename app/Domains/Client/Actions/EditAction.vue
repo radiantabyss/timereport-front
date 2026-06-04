@@ -15,7 +15,10 @@ export default {
 
             let data = await Request.post(`/client/update/${this.item.id}`, fields, true);
             company_fields.client_id = data.item.id;
-            Request.post('/company/company/create', company_fields);
+
+            if ( company_fields.name ) {
+                Request.post('/company/company/create', company_fields);
+            }
 
             this.redirect();
         },
