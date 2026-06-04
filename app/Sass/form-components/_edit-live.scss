@@ -1,0 +1,44 @@
+.edit-live {
+    display: flex;
+    align-items: center;
+    min-width: 20px;
+    cursor: pointer;
+
+    > a {
+        margin-left: 10px;
+        color: $primary;
+        line-height: 0;
+        opacity: 0;
+
+        @include theme() {
+            color: $primary2--dark;
+        }
+    }
+
+    svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    &:hover a {
+        opacity: 1;
+    }
+
+    button {
+        margin-left: 5px;
+        color: $primary;
+
+        @include theme() {
+            color: $primary2--dark;
+        }
+    }
+}
+
+.edit-live--small {
+    font-size: 12px;
+
+    .input {
+        padding: 4px 6px;
+        font-size: 12px;
+    }
+}

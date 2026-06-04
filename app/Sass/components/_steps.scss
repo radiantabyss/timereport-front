@@ -1,0 +1,28 @@
+.steps {
+
+}
+
+.steps__buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.steps__progress {
+    width: 100%;
+    height: 2px;
+    background: $lightgrey;
+
+    @include theme() {
+        background: $lightgrey--dark;
+    }
+
+    div {
+        height: 100%;
+        background: $primary;
+
+        @include theme() {
+            background: $primary2--dark;
+        }
+    }
+}

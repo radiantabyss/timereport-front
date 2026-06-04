@@ -1,0 +1,82 @@
+.dashboard__view {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    position: relative;
+
+    > .miniburger {
+        position: absolute;
+        right: 0;
+        top: -52px;
+    }
+}
+
+.dashboard__panel {
+    flex: auto;
+    margin: 0;
+
+    .pagination {
+        margin: 0 0 20px;
+    }
+
+    .table + .pagination {
+        margin: 20px 0 0;
+    }
+}
+
+.dashboard-menu {
+    display: flex;
+    align-items: center;
+}
+
+.dashboard-menu__link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    position: relative;
+    padding: 6px 8px;
+    border-radius: 2px;
+    color: $text;
+    font-size: 14px;
+    text-align: center;
+    text-decoration: none;
+    transition: padding 0.25s ease;
+    white-space: nowrap;
+
+    @include theme() {
+        color: $text--dark;
+    }
+
+    &:hover, &:active, &:focus {
+        color: $text;
+        text-decoration: none;
+
+        @include theme() {
+            color: $text--dark;
+        }
+    }
+
+    &.active {
+        background: darken($bg, 2%);
+
+        @include theme() {
+            background: rgba($bg--dark, 0.5);
+        }
+    }
+
+    a, a:hover, a:active, a:focus {
+        display: flex;
+        align-items: center;
+        color: $text;
+        text-decoration: none;
+
+        @include theme() {
+            color: $text--dark;
+        }
+    }
+
+    svg {
+        width: 16px;
+        height: 16px;
+    }
+}
